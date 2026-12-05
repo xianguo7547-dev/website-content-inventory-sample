@@ -18,4 +18,6 @@ A project lead supplies a dated list of five content items and copies of four. T
 
 The lead and reviewer would need to agree in writing on the item list and cutoff, format, access arrangements, decision owner, handling of sensitive information, review turnaround and what happens when items are inaccessible or the scope changes. Delivery can be checked by reconciling every supplied ID to a row or documented exclusion, and checking that unknowns and owner decisions remain explicit. These are proposed checks, not evidence that a test was run or an agreement exists.
 
+For a concrete illustration, see the [fictional acceptance walkthrough](acceptance-walkthrough-example.md), including an unmet condition for the inaccessible item.
+
 Design, development, migration, hosting and legal or accessibility compliance are outside this example. Avoid placing private material in a public repository. Questions about adapting the sample to a specific project: xianguo7547@gmail.com.
