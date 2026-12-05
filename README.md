@@ -2,6 +2,8 @@
 
 Use this worksheet to turn an inventory into decisions and traceable changes. The example is fictional; it is not a customer project or a test result. Do not include personal or confidential information in a sample shared publicly.
 
+For a worked item-by-item register, including inaccessible material and a count reconciliation, see the [fictional inventory register example](inventory-register-example.md).
+
 ## 1. Set the boundary
 
 - Project / owner: [ ]  Review date: [ ]  Reviewer: [ ]
@@ -38,7 +40,7 @@ Do not fill a blank source, approval or date by inference. A suggested sentence 
 ## 4. Change and verification log — one row per location
 
 | Finding ID | Exact location | Approved change / decision reference | Implementer and date | Verification method, checker and date | Result / remaining issue | Status |
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
 For a live-site change, verification means checking the actual relevant page after publication against the approved wording and destination, recording the URL, date and result. If live checking is outside scope, leave verification pending and assign it; do not mark closed. No-change decisions may be closed after the owner records the reason and approval; they require no publication check.
