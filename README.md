@@ -2,7 +2,7 @@
 
 Use this worksheet to turn an inventory into decisions and traceable changes. The example is fictional; it is not a customer project or a test result. Do not include personal or confidential information in a sample shared publicly.
 
-For a worked item-by-item register, including inaccessible material and a count reconciliation, see the [fictional inventory register example](inventory-register-example.md).
+For a worked item-by-item register, including inaccessible material and a count reconciliation, see the [fictional inventory register example](inventory-register-example.md). For a project lead's scope and acceptance discussion, see the [fictional partner handoff example](partner-handoff-example.md).
 
 ## 1. Set the boundary
 
